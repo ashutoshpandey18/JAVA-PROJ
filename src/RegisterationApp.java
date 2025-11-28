@@ -197,7 +197,7 @@ public class RegisterationApp extends JFrame {
             Connection con = DriverManager.getConnection(
                 "jdbc:mysql://localhost:3306/userdb?autoReconnect=true&useSSL=false",
                 "root",
-                "63870352887992028671"
+                ""
             );
 
             String sql = "INSERT INTO users (name, email, username, password) VALUES (?, ?, ?, ?)";
